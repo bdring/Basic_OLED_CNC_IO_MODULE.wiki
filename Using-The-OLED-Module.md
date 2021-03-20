@@ -11,7 +11,7 @@ The module only uses 4 pins
 
 <img src="https://github.com/bdring/Basic_OLED_CNC_IO_MODULE/blob/main/images/pinout.png" width="300">
 
-The use of these pins allow it to be used in any of the 6 Pack sockets. Module socket #4 also uses these pins for in the other positions, so you can't use socket #4 while using the OLED module in another socket. If that created a problem, consider using the the OLED in module socket #4.
+The use of these pins allow it to be used in any of the 6 Pack sockets. Module socket #4 also uses these pins for in the other positions, so you can't use socket #4 while using the OLED module in another socket. If that creates a problem, consider using the the OLED in module socket #4.
 
 #### Firmware
 
