@@ -21,4 +21,10 @@ You need to add this line to your machine definition file.
 #define DISPLAY_CODE_FILENAME "Custom/oled_basic.cpp"
 ```
 
+Due to the way custom files are used, you must compile this using PlatformIO. You may also need to add the library. The repo for the library is here. It has instructions on how to add it to PlatformIO.
+
+https://github.com/ThingPulse/esp8266-oled-ssd1306
+
+
+
 
