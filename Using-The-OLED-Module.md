@@ -15,7 +15,7 @@ The use of these pins allow it to be used in any of the 6 Pack sockets. Module s
 
 #### Firmware
 
-You need to add this line to your machine definition file.
+You need to add this line to your machine definition file. There is an example in [this folder](https://github.com/bdring/Basic_OLED_CNC_IO_MODULE/tree/main/machine_defs).
 
 ```cpp
 #define DISPLAY_CODE_FILENAME "Custom/oled_basic.cpp"
