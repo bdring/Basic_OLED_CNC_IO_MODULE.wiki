@@ -25,6 +25,8 @@ Due to the way custom files are used, you must compile this using PlatformIO. Yo
 
 https://github.com/ThingPulse/esp8266-oled-ssd1306
 
+When compiling anything with custom code, like this, you must do a clean before each build.
+
 
 
 
